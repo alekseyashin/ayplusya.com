@@ -34,10 +34,10 @@ header{padding:clamp(24px,2.35vw,46px) 0 0}
 .contacts svg{width:1.25em;height:1.25em}
 .contacts .telegram{background:var(--ink);color:white;border-radius:50px;padding:12px 21px;transition:background .2s}
 .telegram svg{width:1.13em;height:1.13em}
-.intro{display:flex;justify-content:space-between;align-items:center;padding:clamp(24px,2.2vw,47px) 4.2% clamp(31px,2.4vw,62px) 2.6%}
+.intro{display:flex;justify-content:space-between;align-items:center;padding:clamp(32px,3.15vw,60px) 0 clamp(36px,3.35vw,64px)}
 h1{font-size:clamp(4rem,9.4vw,10.85rem);font-weight:800;line-height:.91;letter-spacing:0.001em;margin:-.035em 0 0 -.036em}
 h1 span{color:var(--orange)}
-.hello{width:37.5%;height:auto;transform:rotate(-2deg)}
+.hello{width:38%;max-width:600px;height:auto;border-radius:var(--radius)}
 #work{scroll-margin:20px}
 .toolbar{margin-bottom:clamp(18px,1.75vw,32px)}
 .filters{gap:4px}
@@ -86,7 +86,7 @@ dialog::backdrop{background:#171716b0}
 }
 @media(max-width:960px){
  .wrap{width:92%}
- .intro{padding:34px 2.8% 36px 1%}
+ .intro{padding:34px 0 36px}
  h1{font-size:10.2vw}
  .hello{width:39.5%}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -133,7 +133,7 @@ dialog::backdrop{background:#171716b0}
  .logo{width:88px}
  .intro{flex-direction:column;padding:38px 0 23px;gap:22px}
  h1{font-size:16.55vw;text-align:center;letter-spacing:0;line-height:.88;margin:0}
- .hello{width:66%;max-width:286px}
+ .hello{width:100%}
  .filters{margin:0 -5.55%;padding:0 5.55%;gap:0}
  .filters button{font-size:.9rem;padding:8px 2.1vw}
  .grid{grid-template-columns:1fr;gap:28px}
