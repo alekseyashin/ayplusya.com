@@ -1,0 +1,154 @@
+@font-face{
+  font-family:Bricolage;
+  src:url("bricolage.woff2") format("woff2");
+  font-weight:200 800;
+  font-display:swap
+}
+:root{
+  --ink:#171716;--paper:#faf9f5;--orange:#ff552a;
+  --gap:clamp(16px,1.52vw,28px);
+  --radius:clamp(13px,1.25vw,22px);
+  color:var(--ink);background:var(--paper);
+  font: 100%/1.4 Bricolage,Arial,sans-serif;
+  font-synthesis:none;-webkit-font-smoothing:antialiased;
+  scroll-behavior:smooth;scrollbar-gutter:stable
+}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+a{color:inherit;text-decoration:none}
+button{border:0;background:none;cursor:pointer;font:inherit;color:inherit;padding:0}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+img,svg{display:block}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #3051ff;outline-offset:4px}
+::selection{color:var(--ink);background:#ffb198}
+.wrap{width:90%;max-width:1640px;margin:auto}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip:focus{position:fixed;top:8px;left:8px;padding:10px;background:white;z-index:10}
+header,.contacts,.contacts a,.toolbar,.filters,.views,.caption,.end,.legal,.viewer-head,.viewer-nav{display:flex;align-items:center}
+header,.toolbar,.caption,.end,.legal,.viewer-head,.viewer-nav{justify-content:space-between}
+header{padding:clamp(24px,2.35vw,46px) 0 0}
+.logo{width:clamp(96px,8.65vw,142px);height:auto}
+.contacts{gap:clamp(24px,2.35vw,42px)}
+.contacts a{gap:9px;font-weight:600;letter-spacing:0;font-size:clamp(1rem,1.21vw,1.25rem);min-height:44px}
+.contacts svg{width:1.25em;height:1.25em}
+.contacts .telegram{background:var(--ink);color:white;border-radius:50px;padding:12px 21px;transition:background .2s}
+.telegram svg{width:1.13em;height:1.13em}
+.intro{display:flex;justify-content:space-between;align-items:center;padding:clamp(24px,2.2vw,47px) 4.2% clamp(31px,2.4vw,62px) 2.6%}
+h1{font-size:clamp(4rem,9.4vw,10.85rem);font-weight:800;line-height:.91;letter-spacing:0.001em;margin:-.035em 0 0 -.036em}
+h1 span{color:var(--orange)}
+.hello{width:37.5%;height:auto;transform:rotate(-2deg)}
+#work{scroll-margin:20px}
+.toolbar{margin-bottom:clamp(18px,1.75vw,32px)}
+.filters{gap:4px}
+.filters button{border-radius:50px;min-height:44px;padding:10px clamp(14px,1.35vw,24px);font-size:clamp(1rem,1.2vw,1.25rem);font-weight:570;letter-spacing:0;white-space:nowrap;transition:background .15s}
+.filters button[aria-pressed=true]{background:var(--ink);color:white}
+.views{gap:2px;margin-right:-9px}
+.views button,.close{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+.views svg{height:22px;width:22px;fill:currentColor}
+.views button[aria-pressed=false]{color:#b2b1ad}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(26px,2.55vw,52px) var(--gap)}
+.grid[data-layout=large]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.project{display:block;border-radius:var(--radius);min-width:0}
+.picture{aspect-ratio:1.43;background:#efece6;border-radius:var(--radius);overflow:hidden;position:relative;isolation:isolate}
+.picture img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.25,1)}
+.project[data-id="6"] img{object-position:50% 61%}
+.project[data-id="12"] img{object-position:50% 48%}
+.badge{position:absolute;top:14px;right:14px;background:#171716a8;color:white;width:31px;height:31px;display:grid;place-items:center;border-radius:50%;backdrop-filter:blur(6px)}
+.badge svg{width:18px;height:18px}
+.caption{padding:13px 3px 0;gap:6px}
+h2{font-size:clamp(1.125rem,1.55vw,1.75rem);line-height:1.15;letter-spacing:0;font-weight:680}
+.caption span,#category{font-size:clamp(.875rem,1.07vw,1.1rem);color:#676763;letter-spacing:0}
+footer{padding-top:clamp(56px,6vw,116px)}
+.end{border-top:1px solid #cecec8;padding:36px 0}
+.back{font-weight:620;font-size:1.125rem;letter-spacing:0}
+.legal{padding:22px 0 34px;border-top:1px solid #deded8;font-size:.9375rem;color:#585855;gap:20px}
+html:has(dialog[open]){overflow:hidden}
+dialog{max-width:none;max-height:none;width:100%;height:100%;margin:0;border:none;padding:0;color:var(--ink);background:var(--paper)}
+dialog::backdrop{background:#171716b0}
+.viewer-inner{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:0 4vw;max-width:1980px;margin:auto}
+.viewer-head{padding:16px 0;gap:16px}
+.viewer-head>div{display:flex;align-items:baseline;gap:14px}
+.viewer-head h2{font-size:clamp(1.425rem,2.2vw,2rem)}
+.close,.viewer-nav button{background:var(--ink);color:#fff;flex:none}
+.close svg{width:23px;height:23px}
+.stage{display:grid;place-items:center;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);position:relative;touch-action:pan-y pinch-zoom}
+.loading,#art{grid-area:1/1}
+#art{width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain;border-radius:8px;user-select:none}
+.viewer-nav{padding:20px 0 max(20px,env(safe-area-inset-bottom));gap:4px}
+.viewer-nav button{min-width:112px;font-size:1rem;min-height:44px;font-weight:580;padding:10px 20px;border-radius:42px}
+.position{font-size:1rem;font-weight:530;font-variant-numeric:tabular-nums}
+@media(hover:hover){
+  a.email:hover span,.legal a:hover,.back:hover{text-decoration:underline;text-underline-offset:4px}
+  .contacts .telegram:hover,.close:hover,.viewer-nav button:hover{background:#304cff}
+  .filters button[aria-pressed=false]:hover,.views button:hover{background:#eae8e2;color:var(--ink)}
+  .project:hover img{transform:scale(1.045)}
+}
+@media(max-width:960px){
+ .wrap{width:92%}
+ .intro{padding:34px 2.8% 36px 1%}
+ h1{font-size:10.2vw}
+ .hello{width:39.5%}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid[data-layout=large]{grid-template-columns:1fr}
+ .contacts{gap:18px}
+ .contacts .telegram{padding:10px 16px}
+ .filters{gap:0}
+ .filters button{padding-inline:13px}
+ .views{gap:0}
+}
+@media(max-width:700px){
+ :root{scrollbar-gutter:auto;--gap:12px}
+ header{padding-top:19px}
+ .logo{width:80px}
+ .contacts{gap:12px}
+ .contacts a{font-size:.9375rem;gap:6px}
+ .contacts .telegram{padding:10px 13px}
+ .toolbar{display:block;position:relative;margin:0 0 15px}
+ .filters{gap:2px;overflow:auto;scrollbar-width:none;margin:0 -4.34%;padding:0 4.34%}
+ .filters::-webkit-scrollbar{display:none}
+ .filters button{padding:9px 13px;min-height:40px;font-size:.9375rem}
+ .views{display:none}
+ .caption{padding:9px 1px 0}
+ .caption span{display:none}
+ h2{font-size:1.0625rem}
+ .grid{row-gap:24px}
+ .badge{width:25px;height:25px;top:9px;right:9px}
+ .badge svg{width:15px;height:15px}
+ .end{padding:22px 0}
+ .back{font-size:1rem}
+ .legal{font-size:.875rem}
+ .viewer-head>div{display:block}
+ .viewer-nav button{padding:9px 14px;min-width:94px}
+ .viewer-nav,.viewer-head{padding-block:14px}
+ .position{font-size:.9375rem}
+}
+@media(max-width:540px){
+ .wrap{width:90%}
+ header .contacts{display:flex;align-items:flex-end;gap:1px;flex-direction:column}
+ header .contacts a{font-size:.925rem;min-height:25px;font-weight:580}
+ header .contacts a svg{width:17px;height:17px}
+ header .contacts .telegram{background:transparent;color:inherit;padding:0}
+ header .contacts .telegram svg{width:16px;height:16px}
+ .logo{width:88px}
+ .intro{flex-direction:column;padding:38px 0 23px;gap:22px}
+ h1{font-size:16.55vw;text-align:center;letter-spacing:0;line-height:.88;margin:0}
+ .hello{width:66%;max-width:286px}
+ .filters{margin:0 -5.55%;padding:0 5.55%;gap:0}
+ .filters button{font-size:.9rem;padding:8px 2.1vw}
+ .grid{grid-template-columns:1fr;gap:28px}
+ .caption span{display:block}
+ h2{font-size:1.25rem}
+ .badge{width:30px;height:30px;top:12px;right:12px}
+ .badge svg{width:17px;height:17px}
+ .end,.end .contacts{flex-direction:column;gap:12px}
+ .end .contacts{order:-1;gap:0}
+ .end .contacts .telegram{margin:6px 0 14px}
+ .end .contacts a{font-size:1.125rem}
+ .legal{padding:20px 0 24px;gap:6px;font-size:.838rem}
+}
+@media(prefers-reduced-motion:reduce){
+ :root{scroll-behavior:auto}
+ *{transition:none!important}
+}
+@media(max-width:365px){.filters button{padding-inline:1.35vw;font-size:.875rem}}

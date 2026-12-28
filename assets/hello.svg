@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 685 555" fill="none" stroke="#171716" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <title>AYYA's flower in blue sneakers, drawing a loop with a pencil</title>
+ <style>
+  .eyes{transform-origin:317px 195px; animation:blink 5s infinite}
+  .wave{transform-origin:550px 238px;animation:wave 5s ease-in-out infinite}
+  .glint{transform-box:fill-box;transform-origin:center;animation:shine 4s ease-in-out infinite}
+  @keyframes blink{0%,42%,47%,100%{transform:scaleY(1)}44%,45%{transform:scaleY(.09)}}
+  @keyframes wave{0%,58%,78%,100%{transform:rotate(0deg)}63%,73%{transform:rotate(10deg)}68%{transform:rotate(-4deg)}}
+  @keyframes shine{0%,70%,100%{transform:scale(1)}80%{transform:scale(.65) rotate(-12deg)}}
+  @media(prefers-reduced-motion:reduce){.eyes,.wave,.glint{animation:none}}
+ </style>
+ <defs>
+  <path id="spark" fill="#171716" stroke="none" d="M0-37C4-12 9-6 29 0 8 6 5 11 0 37-5 12-9 6-29 0-9-5-5-11 0-37Z"/>
+ </defs>
+ <ellipse cx="341" cy="517" rx="174" ry="13" stroke="none" fill="#171716"/>
+ <path d="M109 492C38 518-4 461 56 444C127 424 163 485 114 494C66 504 27 465 71 416" stroke-width="6.5"/>
+ <path d="M323 313Q320 408 246 444M386 314Q406 441 492 425" stroke-width="35"/>
+ <!-- Rear shoe -->
+ <g transform="rotate(-25 509 416)">
+   <path fill="#fffdf5" d="M452 393Q467 410 489 395L509 439 471 458Q457 462 454 449Q451 445 456 440L445 413Q435 398 452 393Z"/>
+   <path d="m458 404 11 26m-15-9 6 12" stroke-width="3.5"/>
+   <path fill="#3456fd" d="M483 450C455 445 464 424 476 415Q491 402 484 391C465 357 493 321 535 327Q580 331 570 386L553 452Q547 477 524 471Z"/>
+   <path fill="#fffdf5" d="M519 331Q569 344 549 398L533 450Q528 463 514 468L533 476Q548 481 557 454L577 385Q594 317 534 324Q526 325 519 331Z"/>
+   <path d="m488 392 19-5m-22 18 21-3" stroke="#fffdf5" stroke-width="7"/>
+ </g>
+ <!-- Front shoe -->
+ <g transform="rotate(12 224 451)">
+   <path fill="#fffdf5" d="M241 408Q256 429 278 427L258 471 213 455 229 421Q225 411 241 408Z"/>
+   <path d="m247 426-9 21m22-15-7 16" stroke-width="3.5"/>
+   <path fill="#3456fd" d="M135 486C121 448 144 413 182 415Q210 417 230 443Q242 459 266 444Q281 438 283 451L276 493Q272 509 256 509H173Q143 509 135 486Z"/>
+   <path fill="#fffdf5" d="M154 424Q119 466 167 484Q187 490 273 486C285 484 281 507 268 510Q241 514 176 511C112 509 110 441 154 424Z"/>
+   <path d="m224 445-14 12m2-23-14 11" stroke="#fffdf5" stroke-width="7"/>
+ </g>
+ <path d="M247 209Q225 298 153 268M422 213Q499 344 558 224" stroke-width="31"/>
+ <!-- Glove and peace sign -->
+ <g class="wave" fill="#fffdf5">
+  <path d="M527 237C499 211 498 189 507 168C514 152 532 156 533 168L524 123C520 95 552 89 560 113L574 160L591 106C602 78 637 92 626 122L604 174Q630 178 618 201C624 218 603 246 575 251Z"/>
+  <path d="M604 174Q575 166 572 180Q568 190 591 199C556 188 551 222 588 220M618 201Q610 196 591 199M532 166C559 172 564 197 543 198L536 196Q556 203 549 220" stroke-width="4"/>
+  <path d="M514 235Q508 223 519 219Q526 216 538 225L571 244Q582 255 569 264Q554 272 514 235Z"/>
+ </g>
+ <!-- Tangerine flower -->
+ <g transform="rotate(-10 333 205)">
+  <path fill="#ff552a" d="M279 87C281 12 390 13 390 86C453 39 522 124 466 171C544 182 522 286 452 275C495 345 401 393 366 328C340 400 235 359 261 297C189 324 146 227 219 200C149 163 207 59 279 87Z"/>
+  <g class="eyes" fill="#171716" stroke="none">
+    <ellipse cx="291" cy="174" rx="15.5" ry="37"/>
+    <ellipse cx="355" cy="174" rx="15.5" ry="37"/>
+    <path fill="#fffdf5" d="M285 150a5 7 0 1 0 .1 0M349 150a5 7 0 1 0 .1 0"/>
+  </g>
+  <path d="M264 221C283 282 365 287 388 216" stroke-width="8"/>
+  <path d="M248 226Q263 224 273 212M377 209Q387 218 401 219" stroke-width="7"/>
+  <path d="m238 199 9-11m-5 19 11-12m147-6 10-13m0 19 10-13" stroke-width="4"/>
+ </g>
+ <!-- Oversized pencil -->
+ <g transform="translate(72 418) rotate(23)">
+   <path fill="#ffabbb" d="M-25-354V-396Q-25-411-10-411H10Q25-411 25-396V-354Z"/>
+   <path fill="#3456fd" d="M-25-354H25V-69L0 0-25-69Z"/>
+   <path fill="#ffe5ba" d="M-25-69Q-16-84-9-69Q0-85 9-69Q17-84 25-69L0 0Z"/>
+   <path d="M-9-73V-349M9-73V-349" stroke-width="3.5"/>
+   <path fill="#171716" d="M-8-22Q0-29 8-22L0 0Z"/>
+   <path fill="#fffdf5" d="M-26-376H26V-348H-26Z"/>
+   <path d="M-26-364H26" stroke-width="3"/>
+ </g>
+ <g fill="#fffdf5">
+   <path d="M185 245Q196 231 205 244C209 252 201 288 187 300Q171 315 162 294Z"/>
+   <path d="M119 217C99 218 93 231 102 241C85 245 85 261 97 267C85 284 101 295 128 299C157 305 176 299 185 276C195 249 184 218 168 215Q139 206 119 217Z"/>
+   <path d="M102 241Q121 240 133 245M97 267Q111 265 126 271" stroke-width="4"/>
+   <path d="M179 231Q148 199 131 219C124 227 127 240 151 247Q127 249 134 269" stroke-width="4.5"/>
+ </g>
+ <g class="glint"><use xlink:href="#spark" transform="translate(82 149) rotate(-12) scale(.94)"/></g>
+ <use xlink:href="#spark" transform="translate(55 192) scale(.44)"/>
+ <g class="glint"><use xlink:href="#spark" transform="translate(598 304) rotate(9) scale(.69)"/></g>
+ <use xlink:href="#spark" transform="translate(465 45) scale(.56)"/>
+ <path d="m607 73 7-32m15 42 23-19m-8 39 23-4m-73 337 34 7m-41 15 22 11" stroke-width="6"/>
+</svg>

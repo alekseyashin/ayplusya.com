@@ -1,84 +1,226 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policy</title>
-    <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            margin: 40px auto;
-            max-width: 800px;
-            line-height: 1.6;
-            color: #333;
-        }
-        h1 {
-            text-align: center;
-            margin-bottom: 1em;
-        }
-        h2 {
-            margin-top: 1.5em;
-        }
-        ul {
-            margin: 0.5em 0 1em 1.5em;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noimageindex, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#faf9f5">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>AYYA — Illustration &amp; Motion</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/bricolage.woff2">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
 </head>
-<body>
-    <h1>Privacy Policy</h1>
+<body id="top">
+  <a href="#work" class="skip">Skip to work</a>
+  <div class="wrap">
+    <header>
+      <a href="#top" aria-label="AYYA home"><img class="logo" src="assets/ayya.svg" width="183" height="56" alt="AYYA"></a>
+      <div class="contacts">
+        <a href="mailto:info@ayplusya.com" class="email">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3.5"/><path d="m3.2 6 7.3 6.1a2.35 2.35 0 0 0 3 0L20.8 6"/></svg>
+          <span>info@ayplusya.com</span>
+        </a>
+        <a href="https://t.me/alekseyashin" target="_blank" rel="noopener noreferrer" class="telegram" aria-label="Telegram @alekseyashin">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.8 3.4c1.3-.5 2.1.4 1.9 1.7l-3 14.2c-.2 1.2-1.2 1.7-2.3 1l-5.9-4.5-3.1 3c-.4.3-.9.2-1-.4l.5-5.2 10-8-12.4 7.1-3.9-1.2c-1.1-.3-1.1-1.3.1-1.7z"/></svg>
+          <span>@alekseyashin</span>
+        </a>
+      </div>
+    </header>
+    <main>
+      <section class="intro" aria-label="AYYA">
+        <h1>Illustration<br>&amp; motion<span>.</span></h1>
+        <img class="hello" src="assets/hello.svg" width="685" height="555" alt="A smiling orange flower in blue sneakers drawing a loop with a pencil">
+      </section>
+      <section id="work" aria-label="Portfolio">
+        <div class="toolbar" hidden>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button aria-pressed="true" data-filter="All">All work</button>
+            <button aria-pressed="false" data-filter="Characters">Characters</button>
+            <button aria-pressed="false" data-filter="Editorial">Editorial</button>
+            <button aria-pressed="false" data-filter="Digital">Digital</button>
+            <button aria-pressed="false" data-filter="Motion">Motion</button>
+          </div>
+          <div class="views" role="group" aria-label="Gallery layout">
+            <button aria-label="Compact grid" title="Compact grid" aria-pressed="true" data-layout="compact">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h5v5H2zm7.5 0h5v5h-5zM17 2h5v5h-5zM2 9.5h5v5H2zm7.5 0h5v5h-5zm7.5 0h5v5h-5zM2 17h5v5H2zm7.5 0h5v5h-5zm7.5 0h5v5h-5z"/></svg>
+            </button>
+            <button aria-label="Large grid" title="Large grid" aria-pressed="false" data-layout="large">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h8.6v8.6H2zm11.4 0H22v8.6h-8.6zM2 13.4h8.6V22H2zm11.4 0H22V22h-8.6z"/></svg>
+            </button>
+          </div>
+        </div>
+        <p class="sr" id="status" role="status"></p>
+        <div class="grid" data-layout="compact">
+        <a class="project" data-id="0" data-kind="Characters" href="work/26.webp" aria-label="After hours, Characters, 1 image">
+          <div class="picture">
+            <img src="work/t26.webp" alt="Friends lit by the glow of a phone" width="1600" height="1200" fetchpriority="high" decoding="async">
 
-    <p>This privacy policy applies to the <strong>Steal Champs: Party Brawl</strong> app (hereinafter referred to as “Application”) for mobile devices created by <strong>PLAYYA</strong> (hereinafter referred to as “Service Provider”) as an Ad Supported service.</p>
+          </div>
+          <div class="caption"><h2>After hours</h2><span>Characters</span></div>
+        </a>
+        <a class="project" data-id="1" data-kind="Digital" href="work/10.webp" aria-label="Jazz, Digital, 6 images">
+          <div class="picture">
+            <img src="work/t10.webp" alt="An illustrated series about video calls and working from home" width="1920" height="1080" fetchpriority="high" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>Jazz</h2><span>Digital</span></div>
+        </a>
+        <a class="project" data-id="2" data-kind="Editorial" href="work/35.webp" aria-label="Semrush, Editorial, 5 images">
+          <div class="picture">
+            <img src="work/t35.webp" alt="Editorial artwork for stories about marketing and search" width="1680" height="960" fetchpriority="high" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>Semrush</h2><span>Editorial</span></div>
+        </a>
+        <a class="project" data-id="3" data-kind="Motion" href="work/21.webp" aria-label="In the making, Motion, 1 image">
+          <div class="picture">
+            <img src="work/t21.webp" alt="A miniature assembly line in motion" width="1120" height="629" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.5 16.5 10 6 16.5Z" fill="currentColor"/></svg></span>
+          </div>
+          <div class="caption"><h2>In the making</h2><span>Motion</span></div>
+        </a>
+        <a class="project" data-id="4" data-kind="Characters" href="work/20.webp" aria-label="Full bloom, Characters, 2 images">
+          <div class="picture">
+            <img src="work/t20.webp" alt="A playful tangle of flowers on a pink background" width="600" height="600" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>Full bloom</h2><span>Characters</span></div>
+        </a>
+        <a class="project" data-id="5" data-kind="Digital" href="work/22.webp" aria-label="Developer tools, Digital, 2 images">
+          <div class="picture">
+            <img src="work/t22.webp" alt="Developers surrounded by code, screens and tools" width="1920" height="1080" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>Developer tools</h2><span>Digital</span></div>
+        </a>
+        <a class="project" data-id="6" data-kind="Characters" href="work/7.webp" aria-label="Run together, Characters, 1 image">
+          <div class="picture">
+            <img src="work/t7.webp" alt="Runners on a sunlit trail in the hills" width="1448" height="2048" loading="lazy" decoding="async">
 
-    <p>This service is intended for use “AS IS”.</p>
+          </div>
+          <div class="caption"><h2>Run together</h2><span>Characters</span></div>
+        </a>
+        <a class="project" data-id="7" data-kind="Digital" href="work/0.webp" aria-label="Stream together, Digital, 3 images">
+          <div class="picture">
+            <img src="work/t0.webp" alt="Illustrations of livestreams and online audiences" width="1920" height="1080" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>Stream together</h2><span>Digital</span></div>
+        </a>
+        <a class="project" data-id="8" data-kind="Characters" href="work/24.webp" aria-label="Campfire stories, Characters, 2 images">
+          <div class="picture">
+            <img src="work/t24.webp" alt="A group telling stories around a fire" width="600" height="338" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>Campfire stories</h2><span>Characters</span></div>
+        </a>
+        <a class="project" data-id="9" data-kind="Editorial" href="work/39.webp" aria-label="VPN, Editorial, 10 images">
+          <div class="picture">
+            <img src="work/t39.webp" alt="Illustrations about online privacy and streaming" width="1180" height="800" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>VPN</h2><span>Editorial</span></div>
+        </a>
+        <a class="project" data-id="10" data-kind="Motion" href="work/33.webp" aria-label="Work in progress, Motion, 2 images">
+          <div class="picture">
+            <img src="work/t33.webp" alt="From a pencil sketch to a finished illustration" width="1536" height="1024" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.5 16.5 10 6 16.5Z" fill="currentColor"/></svg></span>
+          </div>
+          <div class="caption"><h2>Work in progress</h2><span>Motion</span></div>
+        </a>
+        <a class="project" data-id="11" data-kind="Digital" href="work/15.webp" aria-label="JetBrains, Digital, 2 images">
+          <div class="picture">
+            <img src="work/t15.webp" alt="Promotional artwork for Kodee vs Friction" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>JetBrains</h2><span>Digital</span></div>
+        </a>
+        <a class="project" data-id="12" data-kind="Editorial" href="work/5.webp" aria-label="Teamwork, Editorial, 4 images">
+          <div class="picture">
+            <img src="work/t5.webp" alt="A series about collaboration, events and learning" width="1081" height="1350" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>Teamwork</h2><span>Editorial</span></div>
+        </a>
+        <a class="project" data-id="13" data-kind="Digital" href="work/17.webp" aria-label="Clickbait, Digital, 1 image">
+          <div class="picture">
+            <img src="work/t17.webp" alt="Pop-up windows and spam messages" width="1920" height="1080" loading="lazy" decoding="async">
 
-    <h2>Information Collection and Use</h2>
-    <p>The Application collects information when you download and use it. This information may include:</p>
-    <ul>
-        <li>Your device’s Internet Protocol address (e.g. IP address)</li>
-        <li>The pages of the Application that you visit, the time and date of your visit, the time spent on those pages</li>
-        <li>The time spent on the Application</li>
-        <li>The operating system used on your mobile device</li>
-    </ul>
-    <p>The Application does not gather precise information about the location of your mobile device.</p>
+          </div>
+          <div class="caption"><h2>Clickbait</h2><span>Digital</span></div>
+        </a>
+        <a class="project" data-id="14" data-kind="Characters" href="work/19.webp" aria-label="The night shift, Characters, 2 images">
+          <div class="picture">
+            <img src="work/t19.webp" alt="Energetic characters in pink and violet" width="600" height="455" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>The night shift</h2><span>Characters</span></div>
+        </a>
+        <a class="project" data-id="15" data-kind="Editorial" href="work/25.webp" aria-label="Golden hour, Editorial, 3 images">
+          <div class="picture">
+            <img src="work/t25.webp" alt="A golden composition from linework to colour" width="600" height="1067" loading="lazy" decoding="async">
+            <span class="badge"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="3" width="11" height="11" rx="2.3"/><path d="M3 6v8.5A2.5 2.5 0 0 0 5.5 17H14" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="caption"><h2>Golden hour</h2><span>Editorial</span></div>
+        </a>
+        <a class="project" data-id="16" data-kind="Editorial" href="work/28.webp" aria-label="At the lighthouse, Editorial, 1 image">
+          <div class="picture">
+            <img src="work/t28.webp" alt="A lighthouse keeper and a flock of seabirds" width="752" height="716" loading="lazy" decoding="async">
 
-    <p>The Service Provider may use the information you provide to contact you occasionally with important information, required notices, and marketing promotions.</p>
+          </div>
+          <div class="caption"><h2>At the lighthouse</h2><span>Editorial</span></div>
+        </a>
+        <a class="project" data-id="17" data-kind="Digital" href="work/30.webp" aria-label="Inner space, Digital, 1 image">
+          <div class="picture">
+            <img src="work/t30.webp" alt="A trio of illustrated mobile screens" width="752" height="564" loading="lazy" decoding="async">
 
-    <p>To enhance the experience, the Service Provider may require certain personally identifiable information, which will be retained and used as described in this privacy policy.</p>
+          </div>
+          <div class="caption"><h2>Inner space</h2><span>Digital</span></div>
+        </a>
+        <a class="project" data-id="18" data-kind="Characters" href="work/49.webp" aria-label="Fitting room, Characters, 1 image">
+          <div class="picture">
+            <img src="work/t49.webp" alt="A group choosing clothes in a boutique" width="1121" height="921" loading="lazy" decoding="async">
 
-    <h2>Third‑Party Access</h2>
-    <p>Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their services. The Service Provider may share your information with third parties as described in this privacy policy.</p>
-    <p>Third‑party services with their own privacy policies used by the Application include:</p>
-    <ul>
-        <li>Google Play Services</li>
-        <li>AdMob</li>
-        <li>Google Analytics for Firebase</li>
-        <li>Firebase Crashlytics</li>
-    </ul>
-
-    <h2>Disclosure of Information</h2>
-    <p>The Service Provider may disclose User Provided and Automatically Collected Information:</p>
-    <ul>
-        <li>As required by law</li>
-        <li>In good faith when necessary to protect rights, safety, investigate fraud, or respond to legal requests</li>
-        <li>With trusted service providers who adhere to this privacy policy</li>
-    </ul>
-
-    <h2>Opt‑Out Rights</h2>
-    <p>You can stop all collection of information by uninstalling the Application using your device’s standard uninstall process.</p>
-
-    <h2>Data Retention Policy</h2>
-    <p>User provided data will be retained while you use the Application and for a reasonable time thereafter. To request deletion of your data, contact <a href="mailto:wheatprom@gmail.com">wheatprom@gmail.com</a>.</p>
-
-    <h2>Children</h2>
-    <p>The Application is not intended for children under the age of 13, and no personal data is knowingly collected from them. If such data is discovered, it will be deleted. Parents can contact the Service Provider for assistance.</p>
-
-    <h2>Security</h2>
-    <p>The Service Provider uses physical, electronic, and procedural safeguards to protect your information.</p>
-
-    <h2>Changes</h2>
-    <p>This Privacy Policy may be updated occasionally. Updates will be posted on this page. Continued use of the Application implies acceptance of changes.</p>
-
-    <h2>Consent</h2>
-    <p>By using the Application, you consent to the processing of your information as described in this Privacy Policy.</p>
+          </div>
+          <div class="caption"><h2>Fitting room</h2><span>Characters</span></div>
+        </a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="end">
+        <a href="#top" class="back">Back to top</a>
+        <div class="contacts">
+        <a href="mailto:info@ayplusya.com" class="email">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3.5"/><path d="m3.2 6 7.3 6.1a2.35 2.35 0 0 0 3 0L20.8 6"/></svg>
+          <span>info@ayplusya.com</span>
+        </a>
+        <a href="https://t.me/alekseyashin" target="_blank" rel="noopener noreferrer" class="telegram" aria-label="Telegram @alekseyashin">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.8 3.4c1.3-.5 2.1.4 1.9 1.7l-3 14.2c-.2 1.2-1.2 1.7-2.3 1l-5.9-4.5-3.1 3c-.4.3-.9.2-1-.4l.5-5.2 10-8-12.4 7.1-3.9-1.2c-1.1-.3-1.1-1.3.1-1.7z"/></svg>
+          <span>@alekseyashin</span>
+        </a>
+      </div>
+      </div>
+      <div class="legal"><span>© AYYA</span><a href="/steal-champs/">Steal Champs — Privacy Policy</a></div>
+    </footer>
+  </div>
+  <dialog id="viewer" aria-labelledby="project-name">
+    <div class="viewer-inner">
+      <div class="viewer-head">
+        <div><h2 id="project-name"></h2><span id="category"></span></div>
+        <button class="close" aria-label="Close viewer" title="Close (Esc)" autofocus><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+      <div class="stage"><p role="status" class="loading">Loading…</p><img id="art" alt="" hidden></div>
+      <div class="viewer-nav">
+        <button class="prev">Previous</button>
+        <span class="position" aria-live="polite"></span>
+        <button class="next">Next</button>
+      </div>
+    </div>
+  </dialog>
+  <script type="application/json" id="catalog">[{"name":"After hours","kind":"Characters","alt":"Friends lit by the glow of a phone","pieces":[{"id":26,"w":1600,"h":1200,"animated":false}]},{"name":"Jazz","kind":"Digital","alt":"An illustrated series about video calls and working from home","pieces":[{"id":10,"w":1920,"h":1080,"animated":false},{"id":9,"w":1920,"h":1080,"animated":false},{"id":11,"w":752,"h":423,"animated":false},{"id":8,"w":1920,"h":1080,"animated":false},{"id":12,"w":752,"h":423,"animated":false},{"id":13,"w":1920,"h":1080,"animated":false}]},{"name":"Semrush","kind":"Editorial","alt":"Editorial artwork for stories about marketing and search","pieces":[{"id":35,"w":1680,"h":960,"animated":false},{"id":36,"w":1770,"h":1011,"animated":false},{"id":38,"w":1770,"h":1010,"animated":false},{"id":34,"w":2048,"h":570,"animated":false},{"id":37,"w":1795,"h":500,"animated":false}]},{"name":"In the making","kind":"Motion","alt":"A miniature assembly line in motion","pieces":[{"id":21,"w":1120,"h":629,"animated":true}]},{"name":"Full bloom","kind":"Characters","alt":"A playful tangle of flowers on a pink background","pieces":[{"id":20,"w":600,"h":600,"animated":false},{"id":4,"w":600,"h":480,"animated":false}]},{"name":"Developer tools","kind":"Digital","alt":"Developers surrounded by code, screens and tools","pieces":[{"id":22,"w":1920,"h":1080,"animated":false},{"id":29,"w":752,"h":423,"animated":false}]},{"name":"Run together","kind":"Characters","alt":"Runners on a sunlit trail in the hills","pieces":[{"id":7,"w":1448,"h":2048,"animated":false}]},{"name":"Stream together","kind":"Digital","alt":"Illustrations of livestreams and online audiences","pieces":[{"id":0,"w":1920,"h":1080,"animated":false},{"id":1,"w":1920,"h":1080,"animated":false},{"id":3,"w":2048,"h":1142,"animated":false}]},{"name":"Campfire stories","kind":"Characters","alt":"A group telling stories around a fire","pieces":[{"id":24,"w":600,"h":338,"animated":false},{"id":27,"w":1920,"h":1080,"animated":false}]},{"name":"VPN","kind":"Editorial","alt":"Illustrations about online privacy and streaming","pieces":[{"id":39,"w":1180,"h":800,"animated":false},{"id":41,"w":2048,"h":1388,"animated":false},{"id":48,"w":2048,"h":1388,"animated":false},{"id":40,"w":1180,"h":800,"animated":false},{"id":46,"w":2048,"h":1388,"animated":false},{"id":42,"w":1180,"h":800,"animated":false},{"id":45,"w":1475,"h":1000,"animated":false},{"id":44,"w":1180,"h":800,"animated":false},{"id":47,"w":1180,"h":800,"animated":false},{"id":43,"w":1180,"h":800,"animated":false}]},{"name":"Work in progress","kind":"Motion","alt":"From a pencil sketch to a finished illustration","pieces":[{"id":33,"w":1536,"h":1024,"animated":true},{"id":31,"w":2048,"h":1365,"animated":false}]},{"name":"JetBrains","kind":"Digital","alt":"Promotional artwork for Kodee vs Friction","pieces":[{"id":15,"w":1280,"h":720,"animated":false},{"id":14,"w":1200,"h":630,"animated":false}]},{"name":"Teamwork","kind":"Editorial","alt":"A series about collaboration, events and learning","pieces":[{"id":5,"w":1081,"h":1350,"animated":false},{"id":6,"w":1081,"h":1351,"animated":false},{"id":16,"w":1081,"h":1351,"animated":false},{"id":18,"w":1081,"h":1351,"animated":false}]},{"name":"Clickbait","kind":"Digital","alt":"Pop-up windows and spam messages","pieces":[{"id":17,"w":1920,"h":1080,"animated":false}]},{"name":"The night shift","kind":"Characters","alt":"Energetic characters in pink and violet","pieces":[{"id":19,"w":600,"h":455,"animated":false},{"id":32,"w":752,"h":423,"animated":false}]},{"name":"Golden hour","kind":"Editorial","alt":"A golden composition from linework to colour","pieces":[{"id":25,"w":600,"h":1067,"animated":false},{"id":23,"w":551,"h":1009,"animated":false},{"id":2,"w":600,"h":1066,"animated":false}]},{"name":"At the lighthouse","kind":"Editorial","alt":"A lighthouse keeper and a flock of seabirds","pieces":[{"id":28,"w":752,"h":716,"animated":false}]},{"name":"Inner space","kind":"Digital","alt":"A trio of illustrated mobile screens","pieces":[{"id":30,"w":752,"h":564,"animated":false}]},{"name":"Fitting room","kind":"Characters","alt":"A group choosing clothes in a boutique","pieces":[{"id":49,"w":1121,"h":921,"animated":false}]}]</script>
 </body>
 </html>

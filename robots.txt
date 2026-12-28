@@ -1,0 +1,8 @@
+User-agent: Googlebot-Image
+Disallow: /work/
+
+User-agent: YandexImages
+Disallow: /work/
+
+User-agent: *
+Disallow: /work/
